@@ -76,15 +76,13 @@ This project simulates a basic e-commerce shopping system with multiple pages su
 8. Design product catalog using Grid system  
 9. Design login and registration forms  
 10. Design cart page using HTML table  
-11. Run `index.html` in browser  
-
+11. Run `index.html` in browser
+  
 ---
-
 ## 🧾 Description
 This project is a responsive shopping cart web application built using HTML and CSS. It contains multiple pages with a consistent navigation system and responsive design.
 
 ---
-
 ## 📊 Output
 - Home page with navigation bar  
 - Login and Register forms  
@@ -93,7 +91,6 @@ This project is a responsive shopping cart web application built using HTML and 
 - Fully responsive design for mobile and desktop  
 
 ---
-
 ## ⚠️ Result
 The responsive shopping cart web application was successfully developed using HTML and CSS.
 
